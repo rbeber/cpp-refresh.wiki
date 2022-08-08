@@ -1,7 +1,7 @@
 ```
 Author: rbeber
 Branch: example-task
-Commit: d1717c95c3bcb5fea7298e4a4451faa365f6d80b
+Commit: 9297e37efd20c4fa2f4f47f2ca2b5d41e99c0fa4
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -18,7 +18,7 @@ Commit: d1717c95c3bcb5fea7298e4a4451faa365f6d80b
 
 **`stderr`**
 ```apiblueprint
-./hello.cpp:10:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+./hello.cpp:6:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 
 ```
 
