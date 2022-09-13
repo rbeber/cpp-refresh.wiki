@@ -1,7 +1,7 @@
 ```
 Author: rbeber
 Branch: example-task
-Commit: e165b8e126462e405ba52dae76345b455507909c
+Commit: a0f392d3346f873ed7c807226a85b3024e9bb132
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -25,6 +25,9 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
+
+
+Here is your description:
 You, the clever STL guru that eats UB for breakfast'
 Expected output: 'Welcome to the fortune teller program!
 Please enter your name:
@@ -45,6 +48,9 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
+
+
+Here is your description:
 You, the clever STL guru that eats UB for breakfast
 
 ```
@@ -65,6 +71,9 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
+
+
+Here is your description:
 I, the clever coding beast that finds errors quicker than the compiler'
 Expected output: 'Welcome to the fortune teller program!
 Please enter your name:
@@ -85,6 +94,9 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
+
+
+Here is your description:
 I, the clever coding beast that finds errors quicker than the compiler
 
 ```
