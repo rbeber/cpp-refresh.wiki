@@ -1,7 +1,7 @@
 ```
 Author: rbeber
 Branch: example-task
-Commit: c92fc9b6cad312205ea92244e36d267c9a75edb7
+Commit: e48cc873ec289fa4162153ef89521b1ca88f1746
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -25,7 +25,7 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
-You, the clever STL guru that eats UB for breakfast'
+You, the cleverSTL guru that eats UB for breakfast'
 Expected output: 'Welcome to the fortune teller program!
 Please enter your name:
 Please enter the time of year when you were born:
@@ -45,7 +45,7 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
-You, the clever STL guru that eats UB for breakfast
+You, the cleverSTL guru that eats UB for breakfast
 
 ```
 
@@ -65,7 +65,7 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
-I, the clever coding beast that finds errors quicker than the compiler'
+I, the clevercoding beast that finds errors quicker than the compiler'
 Expected output: 'Welcome to the fortune teller program!
 Please enter your name:
 Please enter the time of year when you were born:
@@ -85,7 +85,7 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
-I, the clever coding beast that finds errors quicker than the compiler
+I, the clevercoding beast that finds errors quicker than the compiler
 
 ```
 
