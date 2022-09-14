@@ -1,13 +1,15 @@
 ```
 Author: rbeber
 Branch: example-task
-Commit: a0f392d3346f873ed7c807226a85b3024e9bb132
+Commit: 7dbb6b20ae36b58213b91a279c5ea1e67b982bd8
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
 |---|---|---|:---:|
 | Example homework | Example task | Ls output test | ✅ |
 |  | Copy of the example (fill me) | Ls output test | ✅ |
+| Homework 1 | Print hello world | Build succeeded | ✅ |
+|  |  | Output is correct | ✅ |
 | Homework 2 | Fortune teller | Build succeeded | ✅ |
 |  |  | Fortune telling checks out for you in spring | ❌ |
 |  |  | Fortune telling checks out for me in autumn | ❌ |
